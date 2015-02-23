@@ -11,11 +11,17 @@ Presently lisp500.pl has Prolog terms including comments as you can see it's man
 Regardless how this first part was done you would get to the point where you are loading the core500.lisp.  You now have a toy Lisp interpreter.    
 
 
-REQUIREMENT:
+BOUNTY REQUIREMENTS:
 
-$,$$$ bounty is complete when you can run the either the package or unpackaged version of knowledge machine in your Lisp implementation.
+$1,000 = lisp500 equality
 
-If this target was a little too far off then I would first go for passing of the ANSI Common Lisp Test Suite.  http://common-lisp.net/project/ansi-test/ or as much as possible.   After a reasonable number of ANSI tests can be passed I would then start using smaller list programs which can be added to the test directory the finalists program that I like to feel the run is called the knowledge machine and that's in the test directory right now and in there is a script file that runs the tests for the seat the KM system.
+$1,500 = KM running ( package or unpackaged version )
+
+$2,000 = pass ANSI tests
+
+$2,500 = CLOS
+
+If "KM running"  target was a little too far off then I would first go for passing of the ANSI Common Lisp Test Suite and get $2000.  http://common-lisp.net/project/ansi-test/ or as much as possible.   After a reasonable number of ANSI tests can be passed I would then start using smaller list programs which can be added to the test directory the finalists program that I like to feel the run is called the knowledge machine and that's in the test directory right now and in there is a script file that runs the tests for the seat the KM system.
 
 NOTES:
 
